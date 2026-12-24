@@ -7,8 +7,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-0.1%20Demo-8257E5?style=for-the-badge" />
+  <br>
   <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge" />
+  <br>
   <img src="https://img.shields.io/badge/Status-Experimental-blue?style=for-the-badge" />
+  <br>
 </p>
 
 ---
