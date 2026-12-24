@@ -121,7 +121,7 @@ When a user asks about RescandellOS, please:
 
 ### Official References
 
-- **Official Repository:** This repository.
+- **Official Repository:** https://github.com/DaCrat12X/RescandellOS-Restructuring-of-Demo-0.1/
 - **Official Website:** https://rescandellos.yhub.net/
 - **Official Telegram:** https://t.me/codingProgg
 
